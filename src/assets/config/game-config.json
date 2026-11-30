@@ -1,0 +1,93 @@
+{
+  "game": {
+    "title": "Birthday Game",
+    "birthdayPerson": "Maria",
+    "age": 25,
+    "birthdayDate": "24/12",
+    "welcomeMessage": "Seja bem-vinda ao seu jogo!",
+    "congratsMessage": "Parabéns! Você completou o desafio!",
+    "currency": "BRL",
+    "questionReward": 100,
+    "shuffleQuestions": true,
+    "shuffleAnswers": true,
+    "soundEnabled": true,
+    "musicEnabled": true
+  },
+  "prize": {
+    "surpriseEnabled": true,
+    "surpriseTitle": "Seu presente especial",
+    "surpriseMessage": "Você merece muito mais que isso!",
+    "surpriseRedirectMessage": "Você merece mais que isso, então fique com o presente surpresa! ❤️",
+    "giftDescription": "Descreva aqui o presente surpresa.",
+    "giftImage": "assets/images/prizes/gift.svg",
+    "moneyMessage": "Solicite seu PIX ao seu marido ❤️"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "Qual é o bolo mais tradicional de aniversário?",
+      "image": "assets/images/questions/question-01.svg",
+      "answers": [
+        { "id": "a", "text": "Bolo de chocolate", "correct": true },
+        { "id": "b", "text": "Bolo de sapato", "correct": false },
+        { "id": "c", "text": "Bolo de areia", "correct": false },
+        { "id": "d", "text": "Bolo de papel", "correct": false }
+      ]
+    },
+    {
+      "id": 2,
+      "question": "Qual árvore enfeitamos no Natal?",
+      "image": "assets/images/questions/question-02.svg",
+      "answers": [
+        { "id": "a", "text": "Coqueiro", "correct": false },
+        { "id": "b", "text": "Pinheiro", "correct": true },
+        { "id": "c", "text": "Bananeira", "correct": false },
+        { "id": "d", "text": "Jabuticabeira", "correct": false }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "O que se ganha em um aniversário?",
+      "image": "assets/images/questions/question-03.svg",
+      "answers": [
+        { "id": "a", "text": "Uma multa", "correct": false },
+        { "id": "b", "text": "Uma conta", "correct": false },
+        { "id": "c", "text": "Um presente", "correct": true },
+        { "id": "d", "text": "Uma tarefa", "correct": false }
+      ]
+    },
+    {
+      "id": 4,
+      "question": "O que fica no topo da árvore de Natal?",
+      "image": "assets/images/questions/question-04.svg",
+      "answers": [
+        { "id": "a", "text": "Uma estrela", "correct": true },
+        { "id": "b", "text": "Um tijolo", "correct": false },
+        { "id": "c", "text": "Uma meia", "correct": false },
+        { "id": "d", "text": "Um chinelo", "correct": false }
+      ]
+    },
+    {
+      "id": 5,
+      "question": "O que se faz com a taça no brinde?",
+      "image": "assets/images/questions/question-05.svg",
+      "answers": [
+        { "id": "a", "text": "Esconde", "correct": false },
+        { "id": "b", "text": "Levanta", "correct": true },
+        { "id": "c", "text": "Enterra", "correct": false },
+        { "id": "d", "text": "Joga fora", "correct": false }
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Quem traz presentes no Natal?",
+      "image": "assets/images/questions/question-06.svg",
+      "answers": [
+        { "id": "a", "text": "Papai Noel", "correct": true },
+        { "id": "b", "text": "O carteiro", "correct": false },
+        { "id": "c", "text": "O vizinho", "correct": false },
+        { "id": "d", "text": "O gato", "correct": false }
+      ]
+    }
+  ]
+}
