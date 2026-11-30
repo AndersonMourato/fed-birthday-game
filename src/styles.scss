@@ -1,0 +1,33 @@
+:root { --gold: #ffd54a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0820; }
+body { font-family: 'Trebuchet MS', Arial, sans-serif; color: #fff; }
+
+.stage { position: fixed; inset: 0; overflow: hidden;
+  background: url('assets/images/background/bg.svg') center / cover no-repeat, #0a0820; }
+.screen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.center { text-align: center; }
+.center h2 { font-size: 3vw; }
+.center p { font-size: 2vw; }
+
+.btn { font: inherit; font-size: 2.4vw; font-weight: bold; color: #3a1a00; cursor: pointer; padding: 2vh 4vw;
+  border: .3vw solid #fff3b0; border-radius: 5vw; background: linear-gradient(180deg, #ffe27a, #ffb81f);
+  transition: transform .2s, box-shadow .2s; }
+.btn:focus, .btn:hover { outline: none; transform: scale(1.08); box-shadow: 0 0 3vw var(--gold), 0 0 0 .5vw #fff; }
+
+.snow { position: absolute; inset: 0; pointer-events: none; opacity: .6;
+  background-image: radial-gradient(circle, #fff 0 .18vw, transparent .2vw), radial-gradient(circle, #fff 0 .12vw, transparent .14vw);
+  background-size: 11vw 17vw, 7vw 11vw; background-position: 0 0, 3vw 5vw; animation: snow 14s linear infinite; }
+
+@keyframes snow { to { background-position: 0 100vh, 3vw 105vh; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideIn { from { opacity: 0; transform: translate3d(6vw, 0, 0); } to { opacity: 1; transform: none; } }
+@keyframes pop { 0% { opacity: 0; transform: scale(.6); } 70% { transform: scale(1.08); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-1vw); } 75% { transform: translateX(1vw); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; }
+  .snow { display: none; }
+}
