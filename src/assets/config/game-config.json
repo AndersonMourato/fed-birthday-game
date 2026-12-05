@@ -16,17 +16,17 @@
   "prize": {
     "surpriseEnabled": true,
     "surpriseTitle": "Seu presente especial",
-    "surpriseMessage": "Você merece muito mais que isso!",
+    "surpriseMessage": "Você merece!",
     "surpriseRedirectMessage": "Você merece mais que isso, então fique com o presente surpresa! ❤️",
-    "giftDescription": "Descreva aqui o presente surpresa.",
-    "giftImage": "assets/images/prizes/gift.svg",
+    "giftDescription": "Iphone 18 Pro Max 256GB.",
+    "giftImage": "assets/images/prizes/iphone.png",
     "moneyMessage": "Solicite seu PIX ao seu marido ❤️"
   },
   "questions": [
     {
       "id": 1,
       "question": "Qual é o bolo mais tradicional de aniversário?",
-      "image": "assets/images/questions/question-01.svg",
+      "image": "assets/images/questions/question-01.png",
       "answers": [
         { "id": "a", "text": "Bolo de chocolate", "correct": true },
         { "id": "b", "text": "Bolo de sapato", "correct": false },
@@ -37,7 +37,7 @@
     {
       "id": 2,
       "question": "Qual árvore enfeitamos no Natal?",
-      "image": "assets/images/questions/question-02.svg",
+      "image": "assets/images/questions/question-02.png",
       "answers": [
         { "id": "a", "text": "Coqueiro", "correct": false },
         { "id": "b", "text": "Pinheiro", "correct": true },
@@ -48,7 +48,7 @@
     {
       "id": 3,
       "question": "O que se ganha em um aniversário?",
-      "image": "assets/images/questions/question-03.svg",
+      "image": "assets/images/questions/question-03.png",
       "answers": [
         { "id": "a", "text": "Uma multa", "correct": false },
         { "id": "b", "text": "Uma conta", "correct": false },
@@ -59,7 +59,7 @@
     {
       "id": 4,
       "question": "O que fica no topo da árvore de Natal?",
-      "image": "assets/images/questions/question-04.svg",
+      "image": "assets/images/questions/question-04.png",
       "answers": [
         { "id": "a", "text": "Uma estrela", "correct": true },
         { "id": "b", "text": "Um tijolo", "correct": false },
@@ -70,7 +70,7 @@
     {
       "id": 5,
       "question": "O que se faz com a taça no brinde?",
-      "image": "assets/images/questions/question-05.svg",
+      "image": "assets/images/questions/question-05.png",
       "answers": [
         { "id": "a", "text": "Esconde", "correct": false },
         { "id": "b", "text": "Levanta", "correct": true },
@@ -81,7 +81,7 @@
     {
       "id": 6,
       "question": "Quem traz presentes no Natal?",
-      "image": "assets/images/questions/question-06.svg",
+      "image": "assets/images/questions/question-06.png",
       "answers": [
         { "id": "a", "text": "Papai Noel", "correct": true },
         { "id": "b", "text": "O carteiro", "correct": false },

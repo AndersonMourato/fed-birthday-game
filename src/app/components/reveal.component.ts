@@ -47,7 +47,7 @@ import { SafeImageComponent } from './safe-image.component';
     .opening .body { animation: open .8s ease forwards; }
     .content { animation: pop .6s ease both; }
     h1 { font-size: 4.5vw; margin: 0 0 2vh; color: var(--gold); }
-    .gift-img { width: 24vw; height: 28vh; margin: 0 auto; border-radius: 2vw; overflow: hidden; border: .3vw solid var(--gold); }
+    .gift-img { width: 24vw; height: auto; margin: 0 auto; border-radius: 2vw; overflow: hidden; border: .3vw solid var(--gold); }
     .desc { font-size: 2.4vw; margin: 2vh 0 0; } .msg { font-size: 2vw; margin: 1vh 0 3vh; opacity: .9; }
     @keyframes open { 0% { transform: scale(1) rotate(0); } 60% { transform: scale(1.4) rotate(-8deg); } 100% { transform: scale(2); opacity: 0; } }
   `,
