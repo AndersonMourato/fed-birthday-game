@@ -8,7 +8,7 @@
 
 > 🤖 **Este projeto foi desenvolvido 100% com auxílio de Inteligência Artificial, a partir de instruções e requisitos definidos pelo idealizador.**
 
-🔗 **Jogue agora:** _https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/_ (preencher após o deploy)
+🔗 **Jogue agora:** https://andersonmourato.github.io/fed-birthday-game/
 
 </div>
 
@@ -68,8 +68,10 @@ Coloque os arquivos em `src/assets/images/questions/` e aponte o caminho em `ima
 ## 🚀 Deploy no GitHub Pages
 1. Envie o código para a branch `main`.
 2. Em **Settings → Pages**, escolha **Source: GitHub Actions**.
-3. O workflow `.github/workflows/deploy.yml` faz build com `--base-href "/<nome-do-repo>/"`, roda os testes e publica.
-4. Atualize o link no topo deste README.
+3. O workflow `.github/workflows/deploy.yml` roda os testes, compila com o `base-href` do repositório e publica automaticamente.
+4. Acesse https://andersonmourato.github.io/fed-birthday-game/ após a conclusão do workflow.
+
+Se a página retornar 404, confirme em **Settings → Pages** que **Source** está definido como **GitHub Actions** e verifique se a execução de **Deploy to GitHub Pages** terminou com sucesso.
 
 Não há roteador: a aplicação é uma página única, então funciona em subdiretório sem configuração de fallback.
 
