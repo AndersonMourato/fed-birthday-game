@@ -1,7 +1,7 @@
 {
   "game": {
     "title": "Birthday Game",
-    "birthdayPerson": "Maria",
+    "birthdayPerson": "Valquíria Natalia",
     "age": 25,
     "birthdayDate": "24/12",
     "welcomeMessage": "Seja bem-vinda ao seu jogo!",
@@ -25,68 +25,100 @@
   "questions": [
     {
       "id": 1,
-      "question": "Qual é o bolo mais tradicional de aniversário?",
+      "question": "Em qual cidade ou praia essa foto foi tirada?",
       "image": "assets/images/questions/question-01.png",
       "answers": [
-        { "id": "a", "text": "Bolo de chocolate", "correct": true },
-        { "id": "b", "text": "Bolo de sapato", "correct": false },
-        { "id": "c", "text": "Bolo de areia", "correct": false },
-        { "id": "d", "text": "Bolo de papel", "correct": false }
+        { "id": "a", "text": "Praia do Gunga", "correct": false },
+        { "id": "b", "text": "Maragogi", "correct": false },
+        { "id": "c", "text": "Natal", "correct": true },
+        { "id": "d", "text": "Porto de Galinhas", "correct": false },
+        { "id": "e", "text": "João Pessoa", "correct": false }
       ]
     },
     {
       "id": 2,
-      "question": "Qual árvore enfeitamos no Natal?",
+      "question": "Em que época do ano foi tirada essa foto?",
       "image": "assets/images/questions/question-02.png",
       "answers": [
-        { "id": "a", "text": "Coqueiro", "correct": false },
-        { "id": "b", "text": "Pinheiro", "correct": true },
-        { "id": "c", "text": "Bananeira", "correct": false },
-        { "id": "d", "text": "Jabuticabeira", "correct": false }
+        { "id": "a", "text": "Carnaval", "correct": false },
+        { "id": "b", "text": "Natal", "correct": true },
+        { "id": "c", "text": "São João", "correct": false },
+        { "id": "d", "text": "Páscoa", "correct": false }
       ]
     },
     {
       "id": 3,
-      "question": "O que se ganha em um aniversário?",
+      "question": "Qual é o local correto dessa foto?",
       "image": "assets/images/questions/question-03.png",
       "answers": [
-        { "id": "a", "text": "Uma multa", "correct": false },
-        { "id": "b", "text": "Uma conta", "correct": false },
-        { "id": "c", "text": "Um presente", "correct": true },
-        { "id": "d", "text": "Uma tarefa", "correct": false }
+        { "id": "a", "text": "Em nossa casa", "correct": false },
+        { "id": "b", "text": "Em Serra Talhada", "correct": false },
+        { "id": "c", "text": "Casa de Merice", "correct": false },
+        { "id": "d", "text": "Antiga casa de Merice", "correct": true }
       ]
     },
     {
       "id": 4,
-      "question": "O que fica no topo da árvore de Natal?",
+      "question": "Em que ano você recebeu esse café da manhã na cama?",
       "image": "assets/images/questions/question-04.png",
       "answers": [
-        { "id": "a", "text": "Uma estrela", "correct": true },
-        { "id": "b", "text": "Um tijolo", "correct": false },
-        { "id": "c", "text": "Uma meia", "correct": false },
-        { "id": "d", "text": "Um chinelo", "correct": false }
+        { "id": "a", "text": "2022", "correct": false },
+        { "id": "b", "text": "2023", "correct": false },
+        { "id": "c", "text": "2024", "correct": true },
+        { "id": "d", "text": "2025", "correct": false }
       ]
     },
     {
       "id": 5,
-      "question": "O que se faz com a taça no brinde?",
+      "question": "O que ficou marcado nesse dia?",
       "image": "assets/images/questions/question-05.png",
       "answers": [
-        { "id": "a", "text": "Esconde", "correct": false },
-        { "id": "b", "text": "Levanta", "correct": true },
-        { "id": "c", "text": "Enterra", "correct": false },
-        { "id": "d", "text": "Joga fora", "correct": false }
+        { "id": "a", "text": "Uma grande benção de Deus sobre nós", "correct": true },
+        { "id": "b", "text": "Filme de comédia e muita risadas", "correct": false },
+        { "id": "c", "text": "Filme de terror assustador", "correct": false },
+        { "id": "d", "text": "Dinheiro jogado fora, perdemos tempo", "correct": false }
       ]
     },
     {
       "id": 6,
-      "question": "Quem traz presentes no Natal?",
+      "question": "Que local essa foto representa?",
       "image": "assets/images/questions/question-06.png",
       "answers": [
-        { "id": "a", "text": "Papai Noel", "correct": true },
-        { "id": "b", "text": "O carteiro", "correct": false },
-        { "id": "c", "text": "O vizinho", "correct": false },
-        { "id": "d", "text": "O gato", "correct": false }
+        { "id": "a", "text": "Cabo de Santo Agostinho", "correct": false },
+        { "id": "b", "text": "Ponta Verde", "correct": false },
+        { "id": "c", "text": "Itapuama", "correct": true },
+        { "id": "d", "text": "Mirante dedo de Deus", "correct": false }
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Qual é o dia e mês corretos para essa data comemorativa?",
+      "image": "assets/images/questions/question-07.png",
+      "answers": [
+        { "id": "a", "text": "03/04", "correct": false },
+        { "id": "b", "text": "04/03", "correct": false },
+        { "id": "c", "text": "09/04", "correct": false },
+        { "id": "d", "text": "04/09", "correct": true }
+      ]
+    },
+    {
+      "id": 8,
+      "question": "Esse momento foi na cachoeira de Trinunfo?",
+      "image": "assets/images/questions/question-08.png",
+      "answers": [
+        { "id": "a", "text": "Sim", "correct": false },
+        { "id": "b", "text": "Não", "correct": true }
+      ]
+    },
+    {
+      "id": 9,
+      "question": "Qual a alternativa correta sobre o local da foto?",
+      "image": "assets/images/questions/question-09.png",
+      "answers": [
+        { "id": "a", "text": "Elevador em Natal", "correct": false },
+        { "id": "b", "text": "Elevador em Maceio", "correct": true },
+        { "id": "c", "text": "Elevador em Recife", "correct": false },
+        { "id": "d", "text": "Elevador em João Pessoa", "correct": false }
       ]
     }
   ]
