@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - birthday-valquiria
   workflow_dispatch:
 
 permissions:
