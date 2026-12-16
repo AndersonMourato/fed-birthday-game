@@ -120,6 +120,39 @@
         { "id": "c", "text": "Elevador em Recife", "correct": false },
         { "id": "d", "text": "Elevador em João Pessoa", "correct": false }
       ]
+    },
+    {
+      "id": 10,
+      "question": "Qual é esse shopping?",
+      "image": "assets/images/questions/question-10.png",
+      "answers": [
+        { "id": "a", "text": "Não é um shopping", "correct": true },
+        { "id": "b", "text": "Shopping Maceio", "correct": false },
+        { "id": "c", "text": "Shopping Tacaruna", "correct": false },
+        { "id": "d", "text": "Shopping Rio Mar", "correct": false }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Oque se comemorava neste dia?",
+      "image": "assets/images/questions/question-11.png",
+      "answers": [
+        { "id": "a", "text": "Dia dos Pais", "correct": true },
+        { "id": "b", "text": "Dia das Mães", "correct": false },
+        { "id": "c", "text": "Dia dos Namorados", "correct": false },
+        { "id": "d", "text": "Apenas um dia comum", "correct": false }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Qual foi a virada que marcou este momento?",
+      "image": "assets/images/questions/question-12.png",
+      "answers": [
+        { "id": "a", "text": "2022 -> 2023", "correct": false },
+        { "id": "b", "text": "2023 -> 2024", "correct": true },
+        { "id": "c", "text": "2024 -> 2025", "correct": false },
+        { "id": "d", "text": "2025 -> 2026", "correct": false }
+      ]
     }
   ]
 }
