@@ -7,7 +7,7 @@
     "welcomeMessage": "Seja bem-vinda ao seu jogo!",
     "congratsMessage": "Parabéns! Você completou o desafio!",
     "currency": "BRL",
-    "questionReward": 100,
+    "questionReward": 80,
     "shuffleQuestions": true,
     "shuffleAnswers": true,
     "soundEnabled": true,
@@ -16,9 +16,9 @@
   "prize": {
     "surpriseEnabled": true,
     "surpriseTitle": "Seu presente especial",
-    "surpriseMessage": "Você merece!",
+    "surpriseMessage": "Parabéns, você merece!",
     "surpriseRedirectMessage": "Você merece mais que isso, então fique com o presente surpresa! ❤️",
-    "giftDescription": "Iphone 18 Pro Max 256GB.",
+    "giftDescription": "Iphone 15 Pro 256GB.",
     "giftImage": "assets/images/prizes/iphone.png",
     "moneyMessage": "Solicite seu PIX ao seu marido ❤️"
   },
